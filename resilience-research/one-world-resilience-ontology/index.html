@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Typed, qualified links between the codes of the One World Resilience Taxonomy, each with a status that says how far it can be relied on.">
+  <title>One World Resilience Ontology · AI-Assisted Research</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+  <style>
+    .article-copy .table-scroll { max-width: 100%; overflow-x: auto; margin: 1.5rem 0; border: 1px solid var(--line); }
+    .article-copy table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+    .article-copy th, .article-copy td { border: 1px solid var(--line); padding: .6rem; text-align: left; vertical-align: top; }
+    .article-copy th { background: var(--mist); color: var(--navy); }
+    .article-copy code { font-size: .8rem; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <a class="brand" href="../../index.html" aria-label="AI-Assisted Research home" target="_blank" rel="noopener">
+      <span class="brand__mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand__text"><strong>AI-Assisted Research</strong><small>Our Resilient World</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../../research/index.html" target="_blank" rel="noopener">Hypotheses Research</a>
+      <a href="../../resilience-research/index.html" target="_blank" rel="noopener">Resilience Research</a>
+      <a href="../../simulations/index.html" target="_blank" rel="noopener">Resilience Simulations</a>
+      <a href="../../what-if/index.html" target="_blank" rel="noopener">What If Research</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html" target="_blank" rel="noopener">AI-Assisted Research</a></li><li><a href="../index.html" target="_blank" rel="noopener">Resilience Research</a></li><li aria-current="page">One World Resilience Ontology</li></ol></nav>
+    <header class="article-header"><p class="eyebrow">Resilience research 03</p><h1>One World Resilience Ontology</h1>
+      <p class="hero__intro">Typed links between the codes of the One World Resilience Taxonomy, each with a status that says how far it can be relied on.</p>
+      <ul class="meta-list"><li>Author: Rick Molony</li><li>Our Resilient World</li><li>Version 0.1.0, accepted 30 November 2026</li><li>Built on the One World Resilience Taxonomy 2.9.0</li><li>Developed with AI assistance</li><li>CC BY 4.0</li></ul>
+    </header>
+    <div class="article-body"><article class="article-copy">
+<h2 id="summary">Summary</h2>
+<div class="boundary"><p><strong>Status: version 0.1.0, accepted 30 November 2026</strong> as a shared foundation for Our Resilient World's resilience products. It is a structure for organising links, not a set of findings. Almost all of its links are placements, not evidence, and it is not a causal model.</p></div>
+<p>The <a href="../one-world-resilience-taxonomy/index.html" target="_blank" rel="noopener">One World Resilience Taxonomy</a> names the systems, critical decisions, factors, dependencies and other parts of a resilient world, and gives each one a code. The ontology keeps every one of those codes unchanged and adds the links between them.</p>
+<p>Each link says what kind of connection it is (for example, a decision <em>requires</em> an enabler, or electricity <em>depends on</em> telecommunications), carries the qualifiers its source gives, and has one of three statuses. The status is the most important part: it tells you whether a link is just a placement, a recorded dependency, or a hypothesis about cause.</p>
+
+<h2 id="taxonomy-and-ontology">How it differs from the taxonomy</h2>
+<ul>
+<li><strong>The taxonomy is the vocabulary.</strong> It is the stable list of codes, labels and tags. The <a href="../resilience-navigator/index.html" target="_blank" rel="noopener">Resilience Navigator</a> uses only the taxonomy.</li>
+<li><strong>The ontology is built on top.</strong> It turns the taxonomy's tags and maps into typed links, and adds a small number of hand-seeded links about cause. It never changes the taxonomy: a change to a tag is made in the taxonomy and the ontology is rebuilt.</li>
+<li><strong>One source of truth.</strong> Both the taxonomy's export and the ontology are generated from the taxonomy's data files by fixed scripts, so the same inputs always give the same files.</li>
+</ul>
+
+<h2 id="statuses">Three kinds of link</h2>
+<p>Every link carries exactly one status. A tag is never upgraded to evidence.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table style="min-width:560px"><thead><tr><th scope="col">Status</th><th scope="col">Links</th><th scope="col">What it means</th><th scope="col">What it does not mean</th></tr></thead><tbody>
+<tr><td><code>tag</code></td><td>2,706</td><td>The taxonomy places one code with another, for example a decision under a system or a factor against a shock. It is a placement and a candidate link.</td><td>It is <strong>not evidence</strong>. No tag link has been assessed against a source; its evidence status is always “not assessed”.</td></tr>
+<tr><td><code>recorded</code></td><td>41</td><td>A dependency between two systems, copied from the taxonomy's dependency-link map with that map's own strength, conditions and sources. 14 rest on cited evidence and 27 on judgement, and each says which.</td><td>It does not show that every failure of one system stops the other. The conditions say where the dependency holds.</td></tr>
+<tr><td><code>candidate-causal</code></td><td>3</td><td>A hand-seeded claim that one decision affects another. Two are hypotheses and one is partly modelled. Each quotes its source and names the evidence that would confirm it.</td><td>None is <strong>established</strong>. Direction, size, timing and scope are given only where the source supports them, and say “not assessed” otherwise.</td></tr>
+</tbody></table></div>
+
+<h2 id="counts">What version 0.1.0 holds</h2>
+<ul>
+<li><strong>2,750 links:</strong> 2,706 tag, 41 recorded and 3 candidate-causal, across 22 kinds of link.</li>
+<li><strong>349 concepts</strong> from the taxonomy (systems, decisions, factors, dependencies, enablers and others), in 14 groups, all with their taxonomy codes.</li>
+<li><strong>98 sources</strong>, cited by the links that use them.</li>
+</ul>
+<h3 id="causal-links">The three candidate-causal links</h3>
+<p>All three start from the same decision, <code>R13.K2</code> “What population and migration settings fit our resilience?”. They are the first seeded chain, and they are there to test the structure, not to settle the question.</p>
+<ul>
+<li><code>SEED01</code>: affects <code>R08.K3</code> “Is secure housing a guaranteed foundation?”. <em>Partly modelled.</em> Only the projected-household part is represented in a model, under fixed demographic and household assumptions; housing access itself is not modelled.</li>
+<li><code>SEED02</code>: affects <code>R13.K4</code> “Which skills do we guarantee to hold?”. <em>Hypothesis.</em> Sign, size, region and timing are unknown.</li>
+<li><code>SEED03</code>: affects <code>R04.K4</code> “How is care for an ageing population organised and paid for?”. <em>Hypothesis.</em> Sign, size, region and timing are unknown.</li>
+</ul>
+
+<h2 id="explorer">Try the explorer</h2>
+<p>The <a href="explorer.html" target="_blank" rel="noopener">ontology explorer</a> answers three questions by following links (what is exposed if communications fail, what migration settings affect, and which decisions guard against a cascade), and lets you search every concept. Each link it shows carries its status. It is a single page that makes no network requests.</p>
+
+<h2 id="data">Data files</h2>
+<p>The same files are attached to the <a href="https://github.com/OurResilientWorld/AI-Assisted-Research/releases/tag/resilience-ontology-v0.1.0" target="_blank" rel="noopener noreferrer">GitHub release <code>resilience-ontology-v0.1.0</code></a>.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table style="min-width:560px"><thead><tr><th scope="col">File</th><th scope="col">What it is</th><th scope="col">SHA-256</th></tr></thead><tbody>
+<tr><td><a href="data/ows-ontology-0.1.0.jsonld">Ontology</a> (JSON-LD, 1.2 MB)</td><td>Every link with its qualifiers and status, and the sources</td><td><code>0372877e02fddfd45f8b8236fcda33dd9a7d9fab77c5667d5893b0c6d3d28494</code></td></tr>
+<tr><td><a href="data/ows-taxonomy-2.9.0.skos.jsonld">Taxonomy</a> (SKOS JSON-LD, 235 KB)</td><td>Taxonomy 2.9.0 as SKOS concepts and groups</td><td><code>db9c9260d392620c5703e1d4d0e27eddda4f9e7da539ce9c79d1309eae9df4bf</code></td></tr>
+<tr><td><a href="data/ows-ontology-0.1.0-relations.csv">Links</a> (CSV, 370 KB)</td><td>The same 2,750 links, one per row, for spreadsheets</td><td><code>a91700403f3dadb2955b7d2a0ead7750eee234e0e57ffe8e42b8b3472d105012</code></td></tr>
+<tr><td><a href="data/ows-ontology-shapes.ttl">SHACL shapes</a> (Turtle, 25 KB)</td><td>Rules for checking the files. <strong>Written, not yet executed</strong></td><td><code>377cb942c6c334aa804bb99a58a5a9b6fe92e43c19957191896c6e7432f1e774</code></td></tr>
+<tr><td><a href="data/ows-ontology-0.1.0-sources.csv">Sources</a> (CSV, 19 KB)</td><td>The 98 sources with their links or citations</td><td><code>93dfe7c621dc52e4db5b38e1a6d0f94abc11df1bae9d6c2504e2afb10b10485d</code></td></tr>
+</tbody></table></div>
+<p>Identifiers in the files begin with <code>https://research.ourresilient.world/ontology/ows#</code>. They are identifiers only; nothing is published at that address.</p>
+
+<h2 id="limits">Limits</h2>
+<ul>
+<li>Most links are tags. They show where the taxonomy places things, not that one thing causes or needs another.</li>
+<li>Only three links are about cause, and none of them is established.</li>
+<li>The SHACL shapes have not been run, and the JSON-LD has not been checked by a JSON-LD processor. The build's own checks compare the files with each other and with the taxonomy's data files.</li>
+<li>Six sources are unpublished working documents. They are cited by title, owner and year instead of a link.</li>
+<li>Version 0.1.0 is built on Taxonomy 2.9.0. A new taxonomy version means a rebuild and a fresh check.</li>
+</ul>
+
+<h2 id="method-and-authorship-note">Method and authorship note</h2>
+<p>Rick Molony set the purpose and scope, and accepted version 0.1.0. Claude, an AI model made by Anthropic, wrote the schema, the build and check scripts and this page under his direction. A second AI system, Codex, reviewed the build and this public edition. AI is not an author, decision-maker or source of authority. This version has not had an independent human audit. Rick Molony retains authorship and all decisions.</p>
+
+<h2 id="suggested-citation">Suggested citation</h2><div class="citation-box"><p data-citation>Molony, Rick (2026). “One World Resilience Ontology.” Version 0.1.0, November 2026. Resilience Research, Our Resilient World. CC BY 4.0.</p>
+<button class="copy-button" type="button" data-copy-citation>Copy citation</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span></div>
+
+    </article>
+    <aside class="article-aside" aria-labelledby="on-page"><h2 id="on-page">On this page</h2><ul>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#taxonomy-and-ontology">How it differs from the taxonomy</a></li>
+<li><a href="#statuses">Three kinds of link</a></li>
+<li><a href="#counts">What version 0.1.0 holds</a></li>
+<li><a href="#explorer">Try the explorer</a></li>
+<li><a href="#data">Data files</a></li>
+<li><a href="#limits">Limits</a></li>
+<li><a href="#method-and-authorship-note">Method and authorship note</a></li>
+<li><a href="#suggested-citation">Suggested citation</a></li>
+      </ul>
+      <p><a href="../../contribute/correction/index.html" target="_blank" rel="noopener">Suggest a correction</a></p>
+    </aside></div>
+  </main>
+  <footer><nav class="utility-nav" aria-label="Supporting pages"><a href="../../policy-responses/index.html" target="_blank" rel="noopener">Policy Responses</a><a href="../../index.html#method" target="_blank" rel="noopener">Method</a><a href="../../index.html#contribute" target="_blank" rel="noopener">Contribute</a><a href="../../resilience-research/one-world-resilience-taxonomy/index.html" target="_blank" rel="noopener">Resilience Taxonomy</a><a href="../../resilience-research/resilience-navigator/index.html" target="_blank" rel="noopener">Resilience Navigator</a></nav>
+    <p><strong>AI-Assisted Research · <a href="https://www.ourresilient.world/" target="_blank" rel="noopener noreferrer">Our Resilient World</a></strong><br>Research by <a href="mailto:rick.molony@ourresilient.world">Rick Molony</a>, developed with AI assistance.</p>
+    <p>Except where otherwise noted, content is licensed <a href="https://creativecommons.org/licenses/by/4.0/legalcode.en" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</p>
+  </footer>
+</body>
+</html>
