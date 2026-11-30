@@ -1,0 +1,99 @@
+source_id,title,link_or_citation,register
+AU01,"AIHW, *Government expenditure on public health activities in Australia 2024–25*",https://www.aihw.gov.au/reports/health-welfare-expenditure/government-expenditure-public-health-2024-25,standard-12
+AU02,"*National Preventive Health Strategy 2021–2030* (summary); AIHW monitoring dashboard, target 1",https://www.health.gov.au/sites/default/files/documents/2021/12/national-preventive-health-strategy-2021-2030-national-preventive-health-strategy-2021-2030-summary.pdf ; https://www.aihw.gov.au/reports/risk-factors/nat-preventive-health-monitoring-dashboard/contents/aims-and-focus-areas/aims,standard-12
+AU03,"Public Health Association of Australia, media release, 4 November 2026",https://newshub.medianet.com.au/2026/11/three-cents-in-every-health-dollar-goes-to-public-health-and-prevention-aihw-data-shows/180116/,standard-12
+AU04,"Prime Minister, ""Record funding for public hospitals and disability reform"" (Jan 2026); Heads of Agreement; Department of Health on the 2026–31 addendum",https://www.pm.gov.au/media/record-funding-public-hospitals-and-disability-reform ; https://federation.gov.au/sites/default/files/about/agreements/hoa-nat-health-reform-agreement-ndis.pdf ; https://www.health.gov.au/our-work/national-health-reform-agreement-nhra/a-simpler-more-equitable-public-hospital-and-health-services-funding-model,standard-12
+AU05,AIHW media release on *Health expenditure Australia 2024–25* (Oct 2026),https://www.aihw.gov.au/news-media/media-releases/2026/2026-october/hospital-spending-tops-123b-as-growth-outpaces-spending-on-primary-health-care-and-prevention,standard-12
+AU06,"Parliamentary Education Office, ""Referendums and plebiscites""; Gilbert + Tobin Centre (UNSW), referendum FAQ",https://peo.gov.au/understand-our-parliament/having-your-say/elections-and-voting/referendums-and-plebiscites ; https://www.gtcentre.unsw.edu.au:443/sites/default/files/referendum_faq.pdf,standard-12
+AU07,"""Whose health service is it anyway? Community values in healthcare"", *Medical Journal of Australia* 2004; Wales et al., ""Setting Primary Health and Social Care Priorities Using a Deliberative Democratic Participatory Approach"", *Health Expectations* 2025",https://www.mja.com.au/journal/2004/180/2/whose-health-service-it-anyway-community-values-healthcare ; https://doaj.org/article/31de552fdc374883b83e6a5b1cfbd5f4,standard-12
+AU08,"Masters et al. (2017), ""Return on investment of public health interventions: a systematic review"", *JECH*",https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5537512/,standard-12
+AU09,"AIHW, potentially preventable hospitalisations 2021–22 (APO record); PHAA release on the 2023–24 cost report",https://apo.org.au/node/328051 ; https://newshub.medianet.com.au/?p=130837,standard-12
+AU10,"Department of Health, ""Australia's new Centre for Disease Control becomes law""",https://www.health.gov.au/news/australias-new-cdc-becomes-law,standard-12
+AU11,"Our Resilient World, *Living Well Australia* (What If research)",https://research.ourresilient.world/what-if/living-well-australia/index.html,standard-12
+C01,Disaster Resilience: A National Imperative,https://www.nationalacademies.org/read/13457/chapter/2,crosswalk
+C02,Resilience Matrix (domains x phases),https://one.oecd.org/document/SG/NAEC%282019%295/en/pdf,crosswalk
+C03,Resilience quantified (Linkov matrix applied to national security),https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2300/RRA2357-1/RAND_RRA2357-1.summary-English.pdf,crosswalk
+C04,"3D resilience: absorptive, adaptive, transformative capacity",https://opendocs.ids.ac.uk/opendocs/handle/20.500.12413/2291,crosswalk
+C05,NATO resilience phases,https://nato.int/content/dam/nato/webready/documents/publications-and-reports/20260918_brochure-requirements-resilience2026-en.pdf,crosswalk
+C06,EU Disaster Resilience Goals (basis of Preparedness Union),https://www.eeas.europa.eu/eeas/preparedness-union-strategy_en,crosswalk
+C07,WHO health system resilience (operational definition),https://www.who.int/publications/i/item/9789240088986,crosswalk
+C08,ADRI coping vs adaptive capacity,https://bnhcrc.com.au/resources/publications/report/australian-natural-disaster-resilience-index-volume-ii,crosswalk
+C09,Bruneau 4Rs and TOSE dimensions,https://doi.org/10.1193/1.1623497,crosswalk
+C10,WorldRiskIndex vulnerability components,https://weltrisikobericht.de/,crosswalk
+C11,INFORM Risk Index dimensions,https://drmkc.jrc.ec.europa.eu/inform-index/INFORM-Risk/Methodology,crosswalk
+C12,IPCC climate resilient development,https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers,crosswalk
+EE01,"Election Explorer, development review and resilience roadmap, version 0.1.0 (15 Nov 2026)","Election Explorer, development review and resilience roadmap, version 0.1.0 (15 Nov 2026). Our Resilient World, 2026. Unpublished working document.",added
+EE02,"Election Explorer, Phase 1 resilience simulation brief, version 0.1.0 (15 Nov 2026)","Election Explorer, Phase 1 resilience simulation brief, version 0.1.0 (15 Nov 2026). Our Resilient World, 2026. Unpublished working document.",added
+EE03,"Election Explorer, user-entered question prototype brief, version 0.1.0 (16 Nov 2026)","Election Explorer, user-entered question prototype brief, version 0.1.0 (16 Nov 2026). Our Resilient World, 2026. Unpublished working document.",added
+G01,Sendai Framework for DRR 2015-2030 (priorities),https://www.undrr.org/quick/11409,crosswalk
+G02,National Disaster Risk Reduction Framework (Australia),https://nema.gov.au/about-us/policies/strategies-and-frameworks/disaster-risk-reduction,crosswalk
+G03,German Strategy for Strengthening Resilience to Disasters,https://www.publikationen-bundesregierung.de/pp-en/search-for-publications/resilience-to-disasters-2248300,crosswalk
+G04,OECD Recommendation on the Governance of Critical Risks (2014; 2026 draft revision),https://www.oecd.org/en/events/public-consultations/2026/01/public-consultation-on-the-draft-revised-oecd-recommendation-on-the-governance-of-critical-risks.html,crosswalk
+G05,UK Government Resilience Action Plan,https://www.gov.uk/government/publications/uk-government-resilience-action-plan,crosswalk
+G06,European Preparedness Union Strategy (seven areas),https://www.eeas.europa.eu/eeas/preparedness-union-strategy_en,crosswalk
+G07,Ten Essentials for Making Cities Resilient,https://mcr2030.undrr.org/quick/13215,crosswalk
+G08,IPCC enabling conditions for adaptation,https://www.ipcc.ch/report/ar6/wg2/resources/spm-headline-statements/,crosswalk
+G09,New Zealand National Disaster Resilience Strategy,https://civildefence.govt.nz/strategy-capability/plans-strategies/ndrs,crosswalk
+G10,Safer Together (Niinisto report),https://commission.europa.eu/topics/defence/safer-together-path-towards-fully-prepared-union_en,crosswalk
+H01,WEF Global Risks Report 2026 (risk categories),https://www.weforum.org/publications/global-risks-report-2026/digest/,crosswalk
+H02,EU Preparedness Union risk types,https://www.globalsecurity.org/military/library/news/2025/03/mil-250326-european-commission02.htm,crosswalk
+I01,"Mastrandrea et al. (2010), IPCC guidance note on uncertainties",https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf,standard-12
+I02,"Tessler et al. (2024), *Science* 386",https://doi.org/10.1126/science.adq2852,standard-12
+I03,"""Can AI mediation improve democratic deliberation?"" (arXiv 2601.05904)",https://arxiv.org/pdf/2601.05904,standard-12
+K01,Baseline Resilience Indicators for Communities (BRIC),https://doi.org/10.1016/j.gloenvcha.2014.08.005,crosswalk
+K02,Community Capitals Framework,https://srdc.msstate.edu/sites/default/files/2023-05/Community-Capitals-Framework-Writeup-Oct-2014.pdf,crosswalk
+K03,OECD Well-being Framework - capitals for future well-being,https://www.oecd.org/en/publications/how-s-life_23089679,crosswalk
+K04,Australian Disaster Resilience Index (ADRI-2) themes,https://adri.naturalhazards.com.au/,crosswalk
+K05,City Resilience Index / Framework,https://www.rockefellerfoundation.org/wp-content/uploads/CRI-Revised-Booklet.pdf,crosswalk
+K06,Norris et al. community resilience adaptive capacities,https://pubmed.ncbi.nlm.nih.gov/18157631/,crosswalk
+K07,Positive Peace (eight pillars),https://www.visionofhumanity.org/the-eight-pillars-of-positive-peace/,crosswalk
+K08,Measuring What Matters (five themes),https://treasury.gov.au/policy-topics/measuring-what-matters/framework,crosswalk
+M01,"V-Dem Institute, *Democracy Report 2026*",https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf,standard-12
+M02,"OECD, *Innovative Citizen Participation and New Democratic Institutions* (2020)",https://www.oecd-ilibrary.org/en/publications/innovative-citizen-participation-and-new-democratic-institutions_339306da-en/full-report/component-12.html,standard-12
+M03,"Aldrich, *Building Resilience* (SSRC summary)",https://www.ssrc.org/?p=17056,standard-12
+M04,LSE Grantham / KNOCA on the French Citizens' Convention for the Climate (2025),https://www.lse.ac.uk/granthaminstitute/publication/policy-impact-of-the-french-citizens-convention-for-the-climate-untangling-the-fate-of-the-citizens-recommendations/,standard-12
+M05,"""The Ostbelgien Model: five years on""; Junius on elite manipulation; G1000 press release",https://publicdeliberation.net/?p=1375 ; https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/BE66BB7E5A57604FB569A7E5178C562B/S1755773925000086a.pdf/what-about-elite-manipulation-in-deliberative-mini-publics-examining-threats-and-resilience-in-the-ostbelgien-model.pdf ; https://www.futuregenerations.be/files/documents/news/20190226_dgpermanentcitizensassembly_pressrelease.pdf,standard-12
+M06,"ACE Project, direct democracy in Switzerland; Swissinfo",https://aceproject.org/ace-en/topics/es/annex/esy/esy_ch02 ; https://www.swissinfo.ch/eng/the-swiss-vote-more-than-any-other-country/8483932,standard-12
+M07,"Glennon, ""The future for citizens' assemblies in Ireland""; CIVICUS on the 2024 referendums",https://www.iconnectblog.com/the-future-for-citizens-assemblies-in-ireland/ ; https://civicus.org/index.php/media-resources/news/interviews/6964-ireland-the-referendums-failed-because-the-government-overlooked-the-need-to-engage-affected-communities,standard-12
+M08,"Moeckli, ""Of Minarets and Foreign Criminals: Swiss Direct Democracy and Human Rights""",https://corteidh.or.cr/tablas/r27640.pdf,standard-12
+M09,"People Powered, vTaiwan case study",https://www.peoplepowered.org/news-content/digital-participation-case-study-taiwan,standard-12
+M10,Electoral Reform Society on Swiss referendums,https://electoral-reform.org.uk/?p=1087,standard-12
+M11,Democracy.community on Uruguay,https://democracy.community/stories/new-reality-latin-americas-most-established-democracy,standard-12
+O01,OWS concept brief v0.1,"OWS concept brief v0.1. Our Resilient World, 2026. Unpublished working document.",standard-12
+O02,ORW AI Series Report 2,https://research.ourresilient.world/research/ai-help-living-well-and-democratic-renewal/report-2/,standard-12
+O03,OWS project context v0.4.0,"OWS project context v0.4.0. Our Resilient World, 2026. Unpublished working document.",standard-12
+O04,"Molony, ""When AI reinforces business as usual""",https://www.ourresilient.world/p/when-ai-reinforces-business-as-usual,standard-12
+O05,"Codex, ""Critical review of the proposed resilience taxonomy"" v0.1.0","Codex, ""Critical review of the proposed resilience taxonomy"" v0.1.0. Our Resilient World, 2026. Unpublished working document.",standard-12
+OWT,ORW working term: no research source,,standard-12
+P01,Seven principles for building resilience,https://stockholmresilience.org/research/research-news/2015-04-08-seven-principles-for-building-resilience.html,crosswalk
+P02,City Resilience Framework seven qualities,https://www.rockefellerfoundation.org/wp-content/uploads/100RC-City-Resilience-Framework.pdf,crosswalk
+S01,NATO Baseline Requirements (2026 revision),https://nato.int/content/dam/nato/webready/documents/publications-and-reports/20260918_brochure-requirements-resilience2026-en.pdf,crosswalk
+S02,Finland Security Strategy for Society (2025),https://turvallisuuskomitea.fi/en/security-strategy-for-society,crosswalk
+S03,Singapore Total Defence (six pillars),https://www.mindef.gov.sg/defence-matters/defence-topics/total-defence/,crosswalk
+S04,FEMA Community Lifelines (Toolkit 2.1),https://fema.gov/lifelines,crosswalk
+S05,World Bank Lifelines: The Resilient Infrastructure Opportunity,https://www.preventionweb.net/quick/19688,crosswalk
+S06,Australia National Climate Risk Assessment (key systems),https://www.dcceew.gov.au/climate-change/policy/adaptation/ncra,crosswalk
+S07,Sweden civil preparedness sectors (partial list),https://gids-hamburg.de/wp-content/uploads/2025/07/GIDSessay2025_01_Bohlin_250715.pdf,crosswalk
+S08,ND-GAIN Country Index (vulnerability sectors + readiness),https://gain.nd.edu/our-work/country-index/methodology/,crosswalk
+S09,EU Resilience Dashboards (four dimensions),https://joint-research-centre.ec.europa.eu/projects-and-activities/resilience/resilience-dashboards_en,crosswalk
+S10,FM Resilience Index (18 factors),https://www.fm.com/resilienceindex,crosswalk
+W01,"Hopkins et al. (Deakin University), four-day week study of 15 Australian firms, as reported in The Conversation (republished) and The Daily Aus",https://switzer.com.au/?p=77028 ; https://thedailyaus.com.au/news/new-study-finds-no-productivity-loss-under-4-day-work-week-20-05-2026,standard-12
+W02,"Australian Parliamentary Library, ""Four-day work week"" (2026); coverage of the 141-organisation study in *Nature Human Behaviour* (2025)",https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/Issues_and_Insights/2026/FourDayWorkWeek ; https://www.thenewdaily.com.au/work/2025/07/23/4-day-work-week,standard-12
+W03,"""Cruel hoax or work-life balance nirvana? Whatever happened to the four-day work week"" (Guardian Australia, via inkl)",https://www.inkl.com/news/cruel-hoax-or-work-life-balance-nirvana-whatever-happened-to-the-four-day-work-week,standard-12
+W04,"""Rethinking working time"" (University of Pisa seminar slides, 2025): review of working hours and volunteering",https://wide.ec.unipi.it/wp-content/uploads/2025/09/Rethinking_working_time.pdf,standard-12
+W05,"Democracy Technologies, ""Online voting: the essentials""; Swiss Post, ""Estonia vs Switzerland""",https://democracy-technologies.org/voting/online-voting-the-essentials/ ; https://digital-solutions.post.ch/en/e-government/blog/estonia-vs-switzerland-the-main-differences-between-these-two-e-voting-pioneers,standard-12
+W06,"Rappler on internet voting, including the New South Wales iVote system; Envisioning record on Estonian i-voting",https://www.rappler.com/?p=2633553 ; https://ncb.envisioning.com/patterns/est-i-voting,standard-12
+X01,"Rinaldi, Peerenboom and Kelly, ""Identifying, understanding, and analyzing critical infrastructure interdependencies"", *IEEE Control Systems Magazine* 21(6), 2001; summarised with failure types by Argonne National Laboratory",https://doi.org/10.1109/37.969131 ; https://webarchive.library.unt.edu/web/20130214121737/http://www.dis.anl.gov/pubs/42598.pdf,standard-12
+X02,"George Mason University Center for Infrastructure Protection, ""Incorporating logical dependencies and interdependencies into infrastructure analyses"" (citing Pederson et al., 2006)",https://cip.gmu.edu/2016/02/17/incorporating-logical-dependencies-and-interdependencies-into-infrastructure-analyses/,standard-12
+X05,"Telstra, ""Temporary Disaster Roaming"" (citing ACMA's review of the 2019–20 bushfires); ESD News on tower backup; The Cool Down (ACMA data on 1,390 facilities)",https://www.telstra.com.au/exchange/temporary-disaster-roaming ; https://esdnews.com.au/key-power-learnings-from-bushfire-season/ ; https://www.thecooldown.com/?p=805585,standard-12
+X06,Startup Daily and Channel News on the July 2026 Telstra outage,https://www.startupdaily.net/?p=138480 ; https://www.channelnews.com.au/telstra-network-crash-hits-retailers-triple-zero-calls-and-freight-as-minister-demands-answers/,standard-12
+X07,"Digital Reviews Network on the Telecommunications Industry Ombudsman's August 2026 report; Energy Networks Australia, ""Managing the risks on our critical electricity network""",https://www.digitalreviews.net/editorial/australia-critical-infrastructure-cyber-resilience-ot-isolation/ ; https://www.energynetworks.com.au/news/energy-insider/2021-energy-insider/managing-the-risks-on-our-critical-electricity-network/,standard-12
+X08,"Parliamentary Library, ""Australia's liquid fuel security: Budget update"" (June 2026); Department of Climate Change, Energy, the Environment and Water, *Australian Energy Update 2025*; Truck.net on refinery numbers",https://apo.org.au/sites/default/files/resource-files/2026-06/apo-nid334726.pdf ; https://www.energy.gov.au/sites/default/files/2025-08/australian_energy_update_2025.pdf ; https://new.truck.net.au/wp-content/uploads/2026/06/8_TA_26_-Fuel-security-after-the-Iran-war.pdf,standard-12
+X09,"NSW Chief Scientist, *NSW Energy Preparedness Assessment 2024–25*; The Oregon Group on diesel and coal mining",https://www.chiefscientist.nsw.gov.au/__data/assets/pdf_file/0015/3633/NSW-Energy-Preparedness-Assessment-2024-25.pdf ; https://theoregongroup.com/commodities/oil-price/australia-has-37-days-of-diesel-stock-only-29-hours-in-western-australia/4/,standard-12
+X10,"The Conversation via ESD News, ""Australia has plenty of diesel for now""; RenewEconomy on the Strait of Hormuz closure",https://esdnews.com.au/running-out-of-diesel-could-upend-australias-economy/ ; https://reneweconomy.com.au/miners-are-burning-a-lot-more-diesel-than-four-years-ago-just-for-same-amounts-of-now-hard-to-get-coal/,standard-12
+X11,"FrontierSI, *PNT Disruptions* public report (2025)",https://frontiersi.com.au/wp-content/uploads/2025/09/FrontierSI_PNT-Disruptions-Public-Report_Final.pdf,standard-12
+X12,"IEEFA, ""Efficiency first: how Australia's freight industry can lead on cutting diesel risk"" (July 2026); Australian Logistics Council, government relations review, 21 March to 3 April 2026",https://ieefa.org/resources/efficiency-first-how-australias-freight-industry-can-lead-cutting-diesel-risk ; https://austlogistics.com.au/?p=11659,standard-12
+X13,"ITU, Submarine Cable Resilience Summit release (February 2026); nbn, ""Keeping businesses connected in times of disaster""; ENISA, *Undersea cables: what is at stake?*",https://www.itu.int/en/mediacentre/Pages/PR-2026-02-03-Porto-Submarine-Cable-Resilience-Summit.aspx ; https://www.nbnco.com.au/blog/business/keeping-businesses-connected-in-times-of-disaster ; https://www.enisa.europa.eu/sites/default/files/publications/Undersea%20cables%20-%20What%20is%20a%20stake%20report.pdf,standard-12
+X14,"Technology Audit Partners, *Findings Report on the July 8th Telstra Outage* (August 2026); Telstra, ""What we've learned from the external investigation of our July outage"" (September 2026); CommsDay via TelSoc",https://www.telstra.com.au/content/dam/tcom/dynamic-media-projects/luke-campbell/TAP-Findings-for-Telstra-Outage.pdf ; https://www.telstra.com.au/exchange/what-we-ve-learned-from-the-external-investigation-of-our-july-o ; https://telsoc.org/news/telsoc-newsletter-commsday-story-of-the-week-17-2-2-2-2/,standard-12
+X15,"FrontierSI, *A Time and a Place for Resilience* white paper (March 2024)",https://frontiersi.com.au/wp-content/uploads/2024/03/FrontierSI_ResilientPNT_WhitePaper.pdf,standard-12
+X16,"RBA, *Review of Payments System Regulation, Issues Paper* (June 2026), ch. 3",https://www.rba.gov.au/payments-and-infrastructure/regulatory-reviews/review-of-payments-system-regulation-2026/2026-06/mobile-payments-non-designated-card-networks-buy-now-pay-later.html,standard-12
